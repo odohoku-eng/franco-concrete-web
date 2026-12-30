@@ -1,0 +1,6 @@
+{
+  "name": "Franco Concrete",
+  "description": "Licensed & insured residential and commercial concrete contractor in Salina, Kansas 67401. Request a free estimate for driveways, patios, foundations, sidewalks, and slabs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
